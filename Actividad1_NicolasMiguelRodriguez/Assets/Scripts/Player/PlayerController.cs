@@ -44,17 +44,16 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private Slider staminaBar;
     private float currentStamina;
     private float maxStamina = 100f;
-    private float attackCost = 10f;
-    private float sprintCost = 20f;
+
+    private float sprintCost = 10f;
+
+    protected CuerpoaCuerpo melee;
 
     private Coroutine staminaRecharge;
     private float staminaChargeRate = 5f;
 
     //Ataque Cuerpo a Cuerpo
-    private float knifeDamage = 10f;
-    private float knifeAttackDuration = 1f;
-
-
+    private float meleeCost = 10f;
 
     //Componentes agregados y que se reconocen dentro del editor (Layers, componentes, etc)
     [SerializeField]private Rigidbody2D rb;
@@ -72,7 +71,9 @@ public class PlayerController : MonoBehaviour
         staminaBar.minValue = 0f;
         staminaBar.maxValue = maxStamina;
         staminaBar.value = currentStamina;
-        
+
+        melee = GameObject.FindGameObjectWithTag("Player").GetComponent<CuerpoaCuerpo>();
+
     }
 
     // Update is called once per frame
@@ -138,26 +139,24 @@ public class PlayerController : MonoBehaviour
         //Atacar
         if (Input.GetKeyDown("q"))
         {
-            Debug.Log("Attack!");
-
-            currentStamina -= attackCost;
-            if (currentStamina < 0)
+            if (currentStamina < meleeCost)
             {
-                currentStamina = 0;
                 Debug.Log("No Stamina");
             }
-            staminaBar.value = currentStamina;
-
-            if (staminaRecharge !=null)
+            else
             {
-                StopCoroutine(staminaRecharge);
+                
+                currentStamina -= meleeCost;
+                staminaBar.value = currentStamina;
+                melee.HitMelee();
+               
+
+                if (staminaRecharge != null)
+                   StopCoroutine(staminaRecharge);
+                staminaRecharge = StartCoroutine(RechargeStamina());
             }
-            staminaRecharge = StartCoroutine(RechargeStamina());
         }
-
-      
     }
-
     private void FixedUpdate()
     {
         rb.linearVelocity = new Vector2(horizontal * MovementSpeed, rb.linearVelocity.y);
@@ -303,6 +302,8 @@ public class PlayerController : MonoBehaviour
         isWallJumping = false;
     
     }
+
+
 
     //Entrada de Colisiones
     private void OnTriggerEnter2D(Collider2D collision)

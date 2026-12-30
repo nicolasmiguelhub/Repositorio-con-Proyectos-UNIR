@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -10,6 +11,10 @@ public class PlayerHP : MonoBehaviour
     private float invulnTimer;
 
     [SerializeField]private Slider HPSlider;
+
+    [SerializeField] private DeathFade deathFade;
+    
+    private bool dead;
 
     private void Start()
     {
@@ -50,9 +55,13 @@ public class PlayerHP : MonoBehaviour
         currentHP -= damage;
         HPSlider.value = currentHP;
 
-        if (currentHP <= 0)
+        if (currentHP <= 0 && !dead)
         {
-            //GameOver
+            deathFade.Play();
+            Destroy(gameObject);
+
+            dead = true;
+            
         }
     }
 

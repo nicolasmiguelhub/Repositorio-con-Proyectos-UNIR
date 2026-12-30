@@ -8,6 +8,7 @@ TagManager:
   - Ladder
   - CheckPoint
   - BirdEnemy
+  - Enemy
   layers:
   - Default
   - TransparentFX
