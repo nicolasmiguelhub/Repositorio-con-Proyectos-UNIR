@@ -1,0 +1,561 @@
+fileFormatVersion: 2
+guid: b47a8032d792df54bac2a12c60fc00e9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5346394780435930790
+    second: AnimColl6_0
+  - first:
+      213: 497175224222865147
+    second: AnimColl6_1
+  - first:
+      213: -6994068042324374864
+    second: AnimColl6_2
+  - first:
+      213: -5326651784147897977
+    second: AnimColl6_3
+  - first:
+      213: 8439975452387083132
+    second: AnimColl6_4
+  - first:
+      213: 145654646340958606
+    second: AnimColl6_5
+  - first:
+      213: 740211156194643389
+    second: AnimColl6_6
+  - first:
+      213: 6765073212607149332
+    second: AnimColl6_7
+  - first:
+      213: -3658989354135674398
+    second: AnimColl6_8
+  - first:
+      213: -4256700423263090662
+    second: AnimColl6_9
+  - first:
+      213: -8867602977336286556
+    second: AnimColl6_10
+  - first:
+      213: -517908420322649485
+    second: AnimColl6_11
+  - first:
+      213: 6882657796623588906
+    second: AnimColl6_12
+  - first:
+      213: 5132216621632585817
+    second: AnimColl6_13
+  - first:
+      213: -8555837018910211247
+    second: AnimColl6_14
+  - first:
+      213: 7226074563813214686
+    second: AnimColl6_15
+  - first:
+      213: -9179687180075469445
+    second: AnimColl6_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AnimColl6_0
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 1257
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a512d1b064acdc5b0800000000000000
+      internalID: -5346394780435930790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_1
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 1243
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6dde67b3256e600800000000000000
+      internalID: 497175224222865147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_2
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1243
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba0852fb2410fe90800000000000000
+      internalID: -6994068042324374864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_3
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 936
+        width: 342
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781f9a39c6ee316b0800000000000000
+      internalID: -5326651784147897977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_4
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 1182
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c738c8005f0d02570800000000000000
+      internalID: 8439975452387083132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_5
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 1224
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89b90f0128750200800000000000000
+      internalID: 145654646340958606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_6
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 1182
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd43cfef12c54a00800000000000000
+      internalID: 740211156194643389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_7
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 1184
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415b5f47e3e52ed50800000000000000
+      internalID: 6765073212607149332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_8
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 1184
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1aecd8198a83dc0800000000000000
+      internalID: -3658989354135674398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_9
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 950
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18062c94892de4c0800000000000000
+      internalID: -4256700423263090662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_10
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 930
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2acae1312ffe480800000000000000
+      internalID: -8867602977336286556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_11
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 930
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a1c74290500d8f0800000000000000
+      internalID: -517908420322649485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_12
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 950
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e5256dccc148f50800000000000000
+      internalID: 6882657796623588906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_13
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 918
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95004c263db493740800000000000000
+      internalID: 5132216621632585817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_14
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 906
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15348b3ef8f834980800000000000000
+      internalID: -8555837018910211247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_15
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 906
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed98298c78c284460800000000000000
+      internalID: 7226074563813214686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnimColl6_16
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 891
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75f46255233b9080800000000000000
+      internalID: -9179687180075469445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AnimColl6_0: -5346394780435930790
+      AnimColl6_1: 497175224222865147
+      AnimColl6_10: -8867602977336286556
+      AnimColl6_11: -517908420322649485
+      AnimColl6_12: 6882657796623588906
+      AnimColl6_13: 5132216621632585817
+      AnimColl6_14: -8555837018910211247
+      AnimColl6_15: 7226074563813214686
+      AnimColl6_16: -9179687180075469445
+      AnimColl6_2: -6994068042324374864
+      AnimColl6_3: -5326651784147897977
+      AnimColl6_4: 8439975452387083132
+      AnimColl6_5: 145654646340958606
+      AnimColl6_6: 740211156194643389
+      AnimColl6_7: 6765073212607149332
+      AnimColl6_8: -3658989354135674398
+      AnimColl6_9: -4256700423263090662
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
